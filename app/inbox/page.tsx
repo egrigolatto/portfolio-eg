@@ -1,4 +1,5 @@
 import { cookies } from "next/headers";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import {
@@ -61,7 +62,14 @@ export default async function InboxPage({
 
   return (
     <Container>
-      <header className="flex flex-wrap items-center justify-between gap-stack-md border-b border-hairline/10 pb-6">
+      <Link
+        aria-label="Volver al portfolio"
+        className="inline-block font-display text-body-lg font-bold uppercase tracking-widest text-on-surface transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+        href="/"
+      >
+        EG
+      </Link>
+      <header className="mt-8 flex flex-wrap items-center justify-between gap-stack-md border-b border-hairline/10 pb-6">
         <div className="flex items-center gap-4 font-label text-label-caps uppercase tracking-widest text-on-surface">
           <h1>Inbox</h1>
           <span className="text-on-surface-variant/50">
