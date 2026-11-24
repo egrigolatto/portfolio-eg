@@ -41,7 +41,7 @@ export const es = {
       },
       "ai-agent-in-python": {
         description:
-          "Agente de IA que opera sobre archivos reales: lee, escribe y ejecuta Python dentro de un sandbox, con confirmación humana para cada acción destructiva y soporte multi-proveedor (OpenRouter, Ollama local y cualquier API compatible con OpenAI). Cuatro interfaces —CLI, REPL, TUI y Web— y 135 tests que corren sin red.",
+          "Agente de IA que opera sobre archivos reales: lee, escribe y ejecuta Python dentro de un sandbox, con confirmación humana para cada acción destructiva y soporte multi-proveedor (OpenRouter, Ollama local y cualquier API compatible con OpenAI). Cuatro interfaces —CLI, REPL, TUI y Web.",
         alt: "Interfaz Web del agente mostrando la tarjeta de confirmación human-in-the-loop para la herramienta write_file, con actividad de herramientas y uso de tokens en vivo.",
       },
     },
