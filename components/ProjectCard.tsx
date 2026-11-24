@@ -75,15 +75,17 @@ export function ProjectCard({
                 </span>
               </div>
               <div className="flex shrink-0 items-center gap-6 font-label text-label-caps tracking-widest">
-                <a
-                  className="group/link flex items-center gap-1 text-on-surface-variant transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-                  href={project.liveDemoUrl}
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  <span className="uppercase">{content.live}</span>
-                  <ArrowIcon />
-                </a>
+                {project.liveDemoUrl ? (
+                  <a
+                    className="group/link flex items-center gap-1 text-on-surface-variant transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    href={project.liveDemoUrl}
+                    rel="noopener noreferrer"
+                    target="_blank"
+                  >
+                    <span className="uppercase">{content.live}</span>
+                    <ArrowIcon />
+                  </a>
+                ) : null}
                 <a
                   className="group/link flex items-center gap-1 text-on-surface-variant transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                   href={project.sourceUrl}

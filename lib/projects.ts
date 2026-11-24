@@ -1,7 +1,7 @@
 export type Project = {
   name: string;
   slug: string;
-  liveDemoUrl: string;
+  liveDemoUrl?: string;
   sourceUrl: string;
   imageSrc: string;
   tags: string[];
@@ -15,5 +15,12 @@ export const projects: Project[] = [
     sourceUrl: "https://github.com/egrigolatto/SplitExpenses",
     imageSrc: "/images/split-expenses.png",
     tags: ["TypeScript", "React", "Node.js", "PostgreSQL", "Tailwind CSS", "Docker"],
+  },
+  {
+    name: "AI Agent in Python",
+    slug: "ai-agent-in-python",
+    sourceUrl: "https://github.com/egrigolatto/AI-Agent-in-Python",
+    imageSrc: "/images/ai-agent-in-python.png",
+    tags: ["Python", "FastAPI", "Textual", "Ollama", "OpenRouter", "pytest"],
   },
 ];

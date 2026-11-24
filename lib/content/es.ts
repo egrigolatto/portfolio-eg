@@ -39,6 +39,11 @@ export const es = {
           "Repartir gastos compartidos entre varias personas con cálculo automático de saldos, minimizando la cantidad de transferencias necesarias para saldar las deudas.",
         alt: "Resumen de la reunión “Viaje a la costa” en Split Expenses: tabla de saldos por participante y las transferencias mínimas para equilibrar los pagos.",
       },
+      "ai-agent-in-python": {
+        description:
+          "Agente de IA que opera sobre archivos reales: lee, escribe y ejecuta Python dentro de un sandbox, con confirmación humana para cada acción destructiva y soporte multi-proveedor (OpenRouter, Ollama local y cualquier API compatible con OpenAI). Cuatro interfaces —CLI, REPL, TUI y Web— y 135 tests que corren sin red.",
+        alt: "Interfaz Web del agente mostrando la tarjeta de confirmación human-in-the-loop para la herramienta write_file, con actividad de herramientas y uso de tokens en vivo.",
+      },
     },
   },
   toolkit: {

@@ -41,6 +41,11 @@ export const en: Content = {
           "Split shared expenses among a group with automatic balance calculation, minimizing the number of transfers needed to settle up.",
         alt: "Split Expenses summary for the “Viaje a la costa” meeting: per-participant balances and the minimum set of transfers that settle the group.",
       },
+      "ai-agent-in-python": {
+        description:
+          "AI agent that works on real files: reads, writes, and runs Python inside a sandbox, with human confirmation for every destructive action and multi-provider support (OpenRouter, local Ollama, and any OpenAI-compatible API). Four interfaces —CLI, REPL, TUI, and Web— plus 135 offline tests.",
+        alt: "The agent's web interface showing a human-in-the-loop confirmation card for the write_file tool, with live tool activity and token usage.",
+      },
     },
   },
   toolkit: {
