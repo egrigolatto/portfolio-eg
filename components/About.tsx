@@ -9,12 +9,14 @@ export function About({ content }: { content: Content["about"] }) {
     <section className="py-24" id="about">
       <div className="max-w-3xl">
         <SectionHeading label={content.label} />
-        <p className="font-display text-headline-md leading-tight font-light text-on-surface md:text-headline-lg">
+        <p className="max-w-2xl font-display text-headline-md leading-snug font-light text-on-surface">
           {content.statement}
         </p>
-        <p className="mt-stack-md max-w-xl font-body text-body-lg leading-relaxed text-on-surface-variant/80">
-          {content.study}
-        </p>
+        <div className="mt-stack-md max-w-2xl space-y-4 font-body text-body-lg leading-relaxed text-on-surface-variant/80">
+          {content.body.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
         <div className="mt-12 font-label text-label-caps tracking-widest text-on-surface">
           <a
             className="group flex w-fit items-center gap-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"

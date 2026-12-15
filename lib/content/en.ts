@@ -18,17 +18,21 @@ export const en: Content = {
     languageLabel: "Language",
   },
   hero: {
-    role: "Full Stack Developer",
+    role: "Web Developer | Backend & Full Stack",
     intro:
-      "A developer interested in building thoughtful digital experiences and solving problems through technology.",
+      "I build web applications and digital solutions for professionals and businesses.",
+    tags: ["Web development", "Backend", "Digital solutions"],
     cta: "Get in touch",
     cv: "CV",
   },
   about: {
     label: "About",
     statement:
-      "Interested in understanding how things work and continuously learning across the stack.",
-    study: "",
+      "Application Design and Development Technician with a backend focus, dedicated to designing and building applications and digital solutions that solve real problems.",
+    body: [
+      "I am especially interested in systems development, data management, API design, and building maintainable and scalable solutions.",
+      "I seek to understand each project's needs, analyze alternatives, and turn ideas into practical solutions, supporting the process from planning through implementation.",
+    ],
     linkedin: "Connect with me",
   },
   projects: {

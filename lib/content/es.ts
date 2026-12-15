@@ -16,17 +16,21 @@ export const es = {
     languageLabel: "Idioma",
   },
   hero: {
-    role: "Full Stack Developer",
+    role: "Desarrollador Web | Backend & Full Stack",
     intro:
-      "Un desarrollador apasionado por crear experiencias digitales pensadas con propósito y resolver problemas a través de la tecnología.",
+      "Desarrollo aplicaciones web y soluciones digitales para profesionales y negocios.",
+    tags: ["Desarrollo web", "Backend", "Soluciones digitales"],
     cta: "Escríbeme",
     cv: "CV",
   },
   about: {
     label: "Sobre mí",
     statement:
-      "Siempre con ganas de entender cómo funciona todo, aprendiendo un poco más cada día.",
-    study: "",
+      "Técnico en Diseño y Desarrollo de Aplicaciones con orientación al desarrollo backend, enfocado en diseñar y construir aplicaciones y soluciones digitales que resuelvan problemas reales.",
+    body: [
+      "Me interesa especialmente el desarrollo de sistemas, la gestión de datos, el diseño de APIs y la construcción de soluciones mantenibles y escalables.",
+      "Busco comprender las necesidades de cada proyecto, analizar alternativas y transformar ideas en soluciones prácticas, acompañando el proceso desde su planificación hasta su implementación.",
+    ],
     linkedin: "Conecta conmigo",
   },
   projects: {

@@ -34,8 +34,10 @@ Approved deviations from the Stitch design:
   and inside the mobile menu (active language in the accent color). Layout
   and visual treatment remain exactly as in the mockup; only text content
   and the toggle itself are additions.
-- The About section includes, in addition to the statement, a study line
-  and a LinkedIn link provided by the owner (see section 6).
+- The About section includes a lead statement, two body paragraphs and a
+  LinkedIn link provided by the owner (see section 6).
+- The Hero uses the owner's updated role and intro copy and includes a row
+  of specialty tags styled as bordered chips (see section 5).
 
 ## 1. Overview
 
@@ -115,9 +117,19 @@ Content hierarchy:
 - Large name:
   - `Emanuel`
   - `Grigolatto`
-- Main role:
-  - `Full Stack Developer`
-- Short introduction.
+- Main role (from the dictionary):
+  - `Desarrollador Web | Backend & Full Stack` / `Web Developer | Backend & Full Stack`
+- Short introduction (from the dictionary):
+  - `Desarrollo aplicaciones web y soluciones digitales para profesionales y
+    negocios.` / `I build web applications and digital solutions for
+    professionals and businesses.`
+- Specialty tags row (from the dictionary), non-interactive chips:
+  - `Desarrollo web` / `Web development`
+  - `Backend`
+  - `Soluciones digitales` / `Digital solutions`
+  - Styled as compact pill chips (`rounded-full`, `10px` mono caps label),
+    hairline border and deep surface background, smaller and rounder than
+    the CTA buttons.
 - Small CTA:
   - `GET IN TOUCH` / `ESCRÍBEME` (anchors to contact)
   - `MI CV` / `MY CV` (opens the owner's CV in a new tab; same bordered
@@ -145,19 +157,26 @@ The CTA should navigate to the contact section.
 
 Section label: `ABOUT` / `SOBRE MÍ` (from the dictionary).
 
-Main statement (ES default, from the owner's real copy):
+Owner-provided copy (ES default, English in `lib/content/en.ts`), rendered
+as a lead statement followed by two body paragraphs:
 
-`Siempre con ganas de entender cómo funciona todo, aprendiendo un poco más
-cada día.`
+- Lead statement (`font-display`, `headline-md`, light weight):
+  `Técnico en Diseño y Desarrollo de Aplicaciones con orientación al
+  desarrollo backend, enfocado en diseñar y construir aplicaciones y
+  soluciones digitales que resuelvan problemas reales.`
+- Body paragraphs (`body-lg`, secondary text):
+  - `Me interesa especialmente el desarrollo de sistemas, la gestión de
+    datos, el diseño de APIs y la construcción de soluciones mantenibles y
+    escalables.`
+  - `Busco comprender las necesidades de cada proyecto, analizar alternativas
+    y transformar ideas en soluciones prácticas, acompañando el proceso desde
+    su planificación hasta su implementación.`
 
-The statement is the main visual element.
+The lead statement is the main visual element. Its size was reduced from
+`headline-lg` to `headline-md` so the longer copy stays balanced.
 
-Additional owner-provided content (approved deviation, see section 0):
-
-- Secondary line: `Estudiante de la Tecnicatura Superior en Desarrollo de
-  Software en IFTS 29.` (body-lg, secondary text)
-- LinkedIn link row (`Conóceme mejor` / `Get to know me`), styled like the
-  Contact social link: 20px brand icon + mono caps label, accent on hover.
+LinkedIn link row (`Conecta conmigo` / `Connect with me`), styled like the
+Contact social link: 20px brand icon + mono caps label, accent on hover.
 
 Do not add:
 

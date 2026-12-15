@@ -17,6 +17,16 @@ export function Hero({ content }: { content: Content["hero"] }) {
         <p className="max-w-2xl font-body text-sm leading-relaxed text-on-surface-variant/80 sm:text-base md:text-lg">
           {content.intro}
         </p>
+        <ul className="flex flex-wrap gap-2 pt-2 font-label text-[10px] uppercase tracking-widest text-on-surface-variant">
+          {content.tags.map((tag) => (
+            <li
+              className="rounded-full border border-hairline/30 bg-surface-deep/50 px-3 py-1.5"
+              key={tag}
+            >
+              {tag}
+            </li>
+          ))}
+        </ul>
         <div className="flex flex-wrap gap-stack-md pt-2">
           <a
             className="border border-accent px-8 py-4 font-label text-label-caps uppercase tracking-widest text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
