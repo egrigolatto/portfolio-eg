@@ -50,6 +50,11 @@ export const en: Content = {
           "AI agent that works on real files: reads, writes, and runs Python inside a sandbox, with human confirmation for every destructive action and multi-provider support (OpenRouter, local Ollama, and any OpenAI-compatible API). Four interfaces —CLI, REPL, TUI, and Web.",
         alt: "The agent's web interface showing a human-in-the-loop confirmation card for the write_file tool, with live tool activity and token usage.",
       },
+      "activity-tracker": {
+        description:
+          "Web app to track personal activities: surfaces what has gone untouched the longest, keeps context from each session, and measures real focus time with Pomodoro and custom timers that survive browser interruptions. Includes Google sign-in, history, remote MCP access with personal tokens, and Vercel/PostgreSQL deployment.",
+        alt: "Activity Tracker dashboard in dark mode with activity cards sorted by inactivity, risk indicators, and total time invested.",
+      },
     },
   },
   toolkit: {

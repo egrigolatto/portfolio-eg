@@ -48,6 +48,11 @@ export const es = {
           "Agente de IA que opera sobre archivos reales: lee, escribe y ejecuta Python dentro de un sandbox, con confirmación humana para cada acción destructiva y soporte multi-proveedor (OpenRouter, Ollama local y cualquier API compatible con OpenAI). Cuatro interfaces —CLI, REPL, TUI y Web.",
         alt: "Interfaz Web del agente mostrando la tarjeta de confirmación human-in-the-loop para la herramienta write_file, con actividad de herramientas y uso de tokens en vivo.",
       },
+      "activity-tracker": {
+        description:
+          "Aplicación web para seguir actividades personales: detecta cuáles llevan más tiempo sin atención, guarda el contexto de cada sesión y mide el tiempo real de concentración con temporizadores Pomodoro y personalizados que sobreviven a cortes del navegador. Incluye cuentas con Google, historial, acceso MCP remoto con tokens personales y despliegue en Vercel con PostgreSQL.",
+        alt: "Panel de Activity Tracker en tema oscuro con tarjetas de actividades ordenadas por inactividad, indicadores de riesgo y tiempo total invertido.",
+      },
     },
   },
   toolkit: {

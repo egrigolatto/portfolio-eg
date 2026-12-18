@@ -23,4 +23,20 @@ export const projects: Project[] = [
     imageSrc: "/images/ai-agent-in-python.png",
     tags: ["Python", "FastAPI", "Textual", "Ollama", "OpenRouter", "pytest"],
   },
+  {
+    name: "Activity Tracker",
+    slug: "activity-tracker",
+    liveDemoUrl: "https://activity-tracker-delta-sand.vercel.app",
+    sourceUrl: "https://github.com/egrigolatto/Activity-Tracker",
+    imageSrc: "/images/activity-tracker.png",
+    tags: [
+      "Next.js 16",
+      "TypeScript",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Auth.js",
+      "Tailwind CSS",
+      "MCP",
+    ],
+  },
 ];

@@ -193,8 +193,8 @@ Section label: `PROJECTS` / `PROYECTOS`.
 
 The mockup's three placeholder entries (Aether Engine, Nebula Protocol,
 Krypton Core) were removed once real content arrived. The section now
-renders one real project (Split Expenses) and grows naturally as more
-real projects are added.
+renders real projects (Split Expenses, AI Agent in Python, Activity
+Tracker) and grows naturally as more real projects are added.
 
 Each project entry contains:
 
@@ -492,8 +492,9 @@ The portfolio should look sophisticated while its code remains simple.
 The mockup's placeholder projects were replaced by real content. There
 are currently no placeholder texts in the UI:
 
-- The only listed project is real: Split Expenses (demo, repository and
-  screenshot captured from the live app).
+- All listed projects are real: Split Expenses, AI Agent in Python and
+  Activity Tracker (demo, repository and screenshot captured from the
+  live app).
 - GitHub `https://github.com/egrigolatto`, LinkedIn
   `https://www.linkedin.com/in/emanuelgrigolatto/` and CV
   `https://cv-grigolattoemanuel.vercel.app/` are shared links in
