@@ -38,6 +38,9 @@ Approved deviations from the Stitch design:
   LinkedIn link provided by the owner (see section 6).
 - The Hero uses the owner's updated role and intro copy and includes a row
   of specialty tags styled as bordered chips (see section 5).
+- The Contact section includes the owner's email link
+  (`contacto@emanuelgrigolatto.me`) above the GitHub and CV links, with an
+  envelope icon in the same mono-caps style (see section 9).
 
 ## 1. Overview
 
@@ -264,7 +267,7 @@ Two-column desktop layout:
 
 - Section label: `CONTACT`
 - Short invitation to contact.
-- Social/contact links (GitHub + `MI CV`/`MY CV` row with document icon,
+- Social/contact links (email address with envelope icon, GitHub + `MI CV`/`MY CV` row with document icon,
   same mono-caps style).
 
 ### Right

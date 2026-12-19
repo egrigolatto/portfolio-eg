@@ -17,6 +17,27 @@ export function Contact({ content }: { content: Content["contact"] }) {
           <div className="space-y-8 font-label text-label-caps tracking-widest text-on-surface">
             <a
               className="group flex w-fit items-center gap-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              href={`mailto:${LINKS.email}`}
+            >
+              <svg
+                aria-hidden
+                className="h-5 w-5 stroke-on-surface-variant transition-colors group-hover:stroke-accent"
+                fill="none"
+                strokeWidth="1.5"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M3 6h18v12H3V6zm0 1 9 6 9-6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <span className="uppercase transition-colors group-hover:text-accent">
+                {LINKS.email}
+              </span>
+            </a>
+            <a
+              className="group flex w-fit items-center gap-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               href={LINKS.github}
               rel="noopener noreferrer"
               target="_blank"
